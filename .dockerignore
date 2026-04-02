@@ -1,0 +1,13 @@
+.dockerignore
+Dockerfile
+docker-compose.yml
+build/
+.dart_tool/
+.env
+.git/
+.github/
+.gitignore
+.idea/
+.vscode/
+.packages
+*.md

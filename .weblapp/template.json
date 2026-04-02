@@ -1,0 +1,34 @@
+{
+  "name": "dart",
+  "displayName": "Dart Shelf Backend",
+  "description": "Dart backend server using Shelf framework with DI (get_it), dotenv config, and clean architecture",
+  "category": "backend",
+  "language": "dart",
+  "framework": "shelf",
+  "stack": ["dart", "shelf", "get-it", "dotenv"],
+  "features": ["di-container", "middleware", "routing", "unit-testing"],
+  "commands": {
+    "dev": "dart run bin/server.dart",
+    "test": "dart test",
+    "lint": "dart analyze",
+    "format": "dart format ."
+  },
+  "packageManager": "pub",
+  "ci": {
+    "workflowTemplate": "dart",
+    "runner": "ubuntu-latest",
+    "runtime": {
+      "name": "dart",
+      "version": "stable",
+      "setup": "dart-lang/setup-dart@v1",
+      "cache": "pub"
+    },
+    "services": {},
+    "steps": {
+      "install": "dart pub get",
+      "build": null,
+      "test": "dart test",
+      "lint": "dart analyze"
+    }
+  }
+}

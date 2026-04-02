@@ -1,0 +1,16 @@
+name: myapp
+description: A Dart backend service template using Shelf.
+version: 0.1.0
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  dotenv: ^4.2.0
+  get_it: ^8.0.3
+  shelf: ^1.4.2
+  shelf_router: ^1.1.4
+
+dev_dependencies:
+  test: ^1.25.8
+  very_good_analysis: ^6.0.0
